@@ -202,6 +202,7 @@ public class ElevatorSubsystem extends SubsystemBase {
 
   /** Stop at the current measured position and hold it. */
   public void holdPosition() {
+    setBrake(true); // homing may have left the motors in coast
     targetPosition = clampToTravel(getPosition());
     holdingTarget = true;
   }
