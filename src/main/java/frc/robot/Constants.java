@@ -38,6 +38,7 @@ public final class Constants {
 
     // Manual control
     public static final double manualSpeed = 0.1;    // duty cycle while a bumper is held
+    public static final double sweepEndMargin = 1.0; // stop this many rotations short of maxPosition
 
     // Bottoming routine
     public static final double bottomedPosition = 0.8; // below this = "at the bottom"

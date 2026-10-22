@@ -8,6 +8,7 @@ import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import frc.robot.Constants.ElevatorConstants;
 import frc.robot.Constants.OperatorConstants;
 import frc.robot.subsystems.ElevatorSubsystem;
+import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 
 public class RobotContainer {
   private final ElevatorSubsystem elevator = new ElevatorSubsystem();
@@ -39,5 +40,6 @@ public class RobotContainer {
     controller.leftBumper().whileTrue(elevator.manualCommand(-ElevatorConstants.manualSpeed));
 
     controller.back().onTrue(elevator.zeroEncoderCommand());
+    SmartDashboard.putData("Elevator Sweep", elevator.sweepCommand());
   }
 }
