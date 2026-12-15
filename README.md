@@ -2,7 +2,7 @@
 
 Robot code from FRC Team 2869 for an animatronic project: a two-motor elevator driven with an Xbox controller.
 
-> **Status:** unpolished side project, shared as is. Check the CAN IDs, travel limits and motor directions against your own hardware before running it.
+> **Status:** unpolished side project. Check the CAN IDs, travel limits and motor directions against your own hardware before running it.
 
 ## Hardware
 
